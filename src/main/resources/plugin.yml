@@ -1,0 +1,17 @@
+name: CustomCrafts
+version: '1.0.0'
+main: ru.customcrafts.CustomCraftsPlugin
+api-version: '1.21'
+description: Кастомные крафты с GUI для игроков и админа
+commands:
+  crafts:
+    description: Открыть меню всех кастомных крафтов
+    usage: /crafts
+  craftadmin:
+    description: Открыть админ-редактор создания крафта
+    usage: /craftadmin <id>
+    permission: customcrafts.admin
+permissions:
+  customcrafts.admin:
+    description: Доступ к созданию кастомных крафтов
+    default: op
